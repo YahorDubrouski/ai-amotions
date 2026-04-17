@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voice Emotion Detector</title>
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 200 72" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a599ff" />
+              <stop offset="55%" stop-color="#ff7eb9" />
+              <stop offset="100%" stop-color="#ff5c9d" />
+            </linearGradient>
+          </defs>
+          <g class="curve">
+            <path
+              d="M8 44 C 38 12, 62 68, 96 36 S 152 20, 192 40"
+              fill="none"
+              stroke="url(#lg)"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+          </g>
+          <g transform="translate(22 8)">
+            <rect class="bar" x="0" y="28" width="7" height="36" rx="3.5" fill="url(#lg)" opacity="0.9" />
+            <rect class="bar" x="18" y="18" width="7" height="46" rx="3.5" fill="url(#lg)" opacity="0.85" />
+            <rect class="bar" x="36" y="24" width="7" height="40" rx="3.5" fill="url(#lg)" opacity="0.95" />
+            <rect class="bar" x="54" y="12" width="7" height="52" rx="3.5" fill="url(#lg)" opacity="0.8" />
+            <rect class="bar" x="72" y="26" width="7" height="38" rx="3.5" fill="url(#lg)" opacity="0.9" />
+          </g>
+          <g transform="translate(118 8)">
+            <rect class="bar" x="0" y="22" width="7" height="42" rx="3.5" fill="url(#lg)" opacity="0.88" />
+            <rect class="bar" x="18" y="14" width="7" height="50" rx="3.5" fill="url(#lg)" opacity="0.92" />
+            <rect class="bar" x="36" y="26" width="7" height="38" rx="3.5" fill="url(#lg)" opacity="0.85" />
+            <rect class="bar" x="54" y="10" width="7" height="54" rx="3.5" fill="url(#lg)" opacity="0.9" />
+            <rect class="bar" x="72" y="24" width="7" height="40" rx="3.5" fill="url(#lg)" opacity="0.87" />
+          </g>
+        </svg>
+      </div>
+      <h1 id="app-heading">Voice Emotion Detector</h1>
+      <p id="app-subtitle" class="tagline">Tap Start Recording, say one emotional phrase, then tap Stop Recording.</p>
+    </header>
+
+    <main class="card">
+      <button type="button" id="toggle">Start Recording</button>
+      <div id="status"></div>
+      <ol id="results"></ol>
+      <p id="narration" aria-live="polite"></p>
+      <p id="narration-meta"></p>
+    </main>
+
+    <div id="brand-mark" class="brand-mark">AI · voice · shorts</div>
+  </div>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
